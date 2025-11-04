@@ -1,0 +1,21 @@
+# Dependencies
+# This folder can contain thousands of files.
+node_modules/
+
+# Environment Variables
+# NEVER commit this file. It contains your secrets!
+.env
+.env.local
+.env.development.local
+
+# Build output
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
